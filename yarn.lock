@@ -2672,24 +2672,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react-dom-shim@npm:10.6.10":
-  version: 10.6.10
-  resolution: "@storybook/react-dom-shim@npm:10.6.10"
-  peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.10
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-    "@types/react-dom":
-      optional: true
-  checksum: 10c0/c9d0348435c8db2768864bfead4b1f96215ca8fc6d3e0f22d29ac0af32ee60f6be8f3a0a379d63494525bfacf73b768f67095b39a0a12faefcbfed67a0550660
-  languageName: node
-  linkType: hard
-
 "@storybook/react-dom-shim@npm:10.6.9":
   version: 10.6.9
   resolution: "@storybook/react-dom-shim@npm:10.6.9"
@@ -2753,29 +2735,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@storybook/react@npm:^10":
-  version: 10.6.10
-  resolution: "@storybook/react@npm:10.6.10"
-  dependencies:
-    "@storybook/global": "npm:^5.0.0"
-    "@storybook/react-dom-shim": "npm:10.6.10"
-    react-docgen: "npm:^8.0.2"
-    react-docgen-typescript: "npm:^2.2.2"
+"@storybook/react@npm:^11":
+  version: 11.1.2
+  resolution: "@storybook/react@npm:11.1.2"
   peerDependencies:
-    "@types/react": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    "@types/react-dom": ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    storybook: ^10.6.10
-    typescript: ">= 4.9.x"
+    "@types/react": ^18.0.0 || ^19.0.0
+    "@types/react-dom": ^18.0.0 || ^19.0.0
+    react: ^18.0.0 || ^19.0.0
+    react-docgen: ^8.0.2
+    react-docgen-typescript: ^2.2.2
+    react-dom: ^18.0.0 || ^19.0.0
+    storybook: ^11.1.2
+    typescript: ^5.9.0 || ^6.0.0 || ^7.0.0
   peerDependenciesMeta:
     "@types/react":
       optional: true
     "@types/react-dom":
       optional: true
-    typescript:
+    react-docgen:
       optional: true
-  checksum: 10c0/a52737c3027750118527f31269fb5ffbd533e99be971a197ef05666a74bfab9ee2510427e6fed67f25522ce14a465c12b014b15c0896e1df1f3536ff5d934aca
+    react-docgen-typescript:
+      optional: true
+  checksum: 10c0/6905f0e04990a740e256dd42227be544235323c8caf178ea6ea2e9eb15a258377a9935bb3c7f0f5d25e7d36b18e8eeeb47221b9fe03553e0d5bd40d7c9e66476
   languageName: node
   linkType: hard
 
@@ -4426,7 +4407,7 @@ __metadata:
     "@rollup/plugin-terser": "npm:^1.0.0"
     "@rollup/plugin-typescript": "npm:12.3.1"
     "@storybook/addon-webpack5-compiler-swc": "npm:^4.0.2"
-    "@storybook/react": "npm:^10"
+    "@storybook/react": "npm:^11"
     "@storybook/react-webpack5": "npm:^10"
     "@types/jest": "npm:^30.0.0"
     "@types/react": "npm:^19.2.14"
